@@ -21,7 +21,7 @@
     "webpack"
   ],
   "author": "grenudi",
-  "license": "Apache-2.0",
+  "license": "0BSD",
   "bugs": {
     "url": "https://github.com/ground0zero/browser-extension/issues"
   },
